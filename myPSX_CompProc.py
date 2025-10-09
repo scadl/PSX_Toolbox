@@ -265,3 +265,14 @@ def updateCompNamesWKeys():
         comp.label += " Key "+ str(comp.key)
 
     Metashape.app.messageBox(localizedStr.compMarksOk)
+
+def delEcah2nd():
+    app = QApplication.instance()
+    chunk = Metashape.app.document.chunk
+    cameras = list(chunk.cameras)
+
+    for i in range(len(cameras)):
+        if i % 2 == 1:  # Удаляет нечётные (1, 3, 5...)
+            chunk.remove(cameras[i])
+
+    Metashape.app.messageBox("Done")

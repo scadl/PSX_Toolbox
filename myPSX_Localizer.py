@@ -37,6 +37,7 @@ class MyPSX_Localizer:
             self.menu_item_4=u"- Об этом плагине -"
             self.menu_item_5=u"Полигональные Модели из всех Облаков Точек"
             self.menu_item_6=u"Полигональные Модели из всех Связывающих Точек"
+            self.menu_item_7=u"Удалить каждый 2й кадр из блока"
             self.about_msg=("Этот плагин для Metasahpe 2.1.3 и pySide 2 разработан\n"+
                             "Карнаушенко Александром Дмитриевичем (scadl) в Ноябре 2024\n"+
                             "scad.luncher@gmail.com");
@@ -69,6 +70,7 @@ class MyPSX_Localizer:
             self.menu_item_4=u"- About this plugin -"
             self.menu_item_5=u"Meshes from all PointClouds"
             self.menu_item_6=u"Meshes from all Components"
+            self.menu_item_7=u"Delete each 2nd frame from chunk"
             self.about_msg=("This plugin built for Metasahpe 2.1.3 and pySide 2 by\n"+
                             "Karnaushenko Alexander Dmitrievich (scadl) at November 2024\n"+
                             "scad.luncher@gmail.com");

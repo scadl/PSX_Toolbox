@@ -16,6 +16,7 @@ Metashape.app.addMenuItem("SCADl_Toolbox/"+localizedStr.menu_item_2, myPSX_CompP
 Metashape.app.addMenuItem("SCADl_Toolbox/"+localizedStr.menu_item_5, myPSX_MeshBuilder.allPointToMesh)
 #Metashape.app.addMenuItem("SCADl_Toolbox/"+localizedStr.menu_item_6, myPSX_MeshBuilder.allTiePointsToMesh)
 #Metashape.app.addMenuSeparator("SCADl_Toolbox/---------------")
+Metashape.app.addMenuItem("SCADl_Toolbox/"+localizedStr.menu_item_7, myPSX_CompProc.delEcah2nd)
 Metashape.app.addMenuItem("SCADl_Toolbox/"+localizedStr.menu_item_4, myPSX_UITester.aboutPlugin)
 
 
