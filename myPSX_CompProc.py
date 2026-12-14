@@ -7,6 +7,9 @@ from PySide2.QtCore import Qt
 from PySide2.QtWidgets import *
 from PySide2.QtUiTools import QUiLoader
 from enum import Enum
+from datetime import datetime
+
+localizedStr = myPSX_Localizer.MyPSX_Localizer()
 
 class procType(Enum):
     PointCloudONLY = 1
@@ -15,6 +18,7 @@ class procType(Enum):
 
 
 def showMyComponentProcessorDialog():
+
     class myComponentProcessor(QDialog):
 
         qual = 4;
@@ -253,7 +257,6 @@ def showMyComponentProcessorDialog():
 
     app = QApplication.instance()
     parent = app.activeWindow()
-    localizedStr = myPSX_Localizer.MyPSX_Localizer()
     myComponentProcessor(parent)
 
 
@@ -271,8 +274,36 @@ def delEcah2nd():
     chunk = Metashape.app.document.chunk
     cameras = list(chunk.cameras)
 
-    for i in range(len(cameras)):
+    beforeItems = len(cameras)
+
+    for i in range(beforeItems):
         if i % 2 == 1:  # Удаляет нечётные (1, 3, 5...)
             chunk.remove(cameras[i])
 
-    Metashape.app.messageBox("Done")
+    afterItems = len(cameras)
+
+    Metashape.app.messageBox(localizedStr.delEachSecondOk.format(itB=str(beforeItems),itA=str(afterItems)))
+
+def addDateToChunks():
+    
+    chunks = list(Metashape.app.document.chunks)
+    chunkCount = len(chunks)
+
+    
+
+    for ch in chunks:
+
+        print (ch.label)
+
+        dates = set()
+        for cam in ch.cameras:
+            dateTaken = cam.photo.meta["Exif/DateTime"]
+            #print(dateTaken)    
+            dt = datetime.strptime(dateTaken, '%Y:%m:%d %H:%M:%S')
+            dates.add(dt.strftime('%d-%m-%Y'))
+        
+        print(sorted(dates))
+        ch.label += " "+' '.join(sorted(dates))
+    
+
+    Metashape.app.messageBox(localizedStr.addDatesOk.format(procDt=str(chunkCount)))

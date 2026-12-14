@@ -38,6 +38,7 @@ class MyPSX_Localizer:
             self.menu_item_5=u"Полигональные Модели из всех Облаков Точек"
             self.menu_item_6=u"Полигональные Модели из всех Связывающих Точек"
             self.menu_item_7=u"Удалить каждый 2й кадр из блока"
+            self.menu_item_8=u"Добавить даты ко всем блокам"
             self.about_msg=("Этот плагин для Metasahpe 2.1.3 и pySide 2 разработан\n"+
                             "Карнаушенко Александром Дмитриевичем (scadl) в Ноябре 2024\n"+
                             "scad.luncher@gmail.com");
@@ -62,15 +63,18 @@ class MyPSX_Localizer:
             self.compProcUseNet="Использовать сетвую обработку"
             self.compProcQaulItem=["Ульра","Высокое","Среднее","Низкое","Черновое"]
             self.compMarksOk="Ключи успешно добавлены к именам компонентов"
+            self.delEachSecondOk = "Каждая 2е изображение в блоке удалено\nОсталось {itA} из {itB} фото"
+            self.addDatesOk = "К именам {procDt} чанков добавлены даты"
             
         else:
             self.menu_item_1=u"Batch Video Import"
             self.menu_item_2=u"Show Component keys"
             self.menu_item_3=u"Batch Component Processor"
             self.menu_item_4=u"- About this plugin -"
-            self.menu_item_5=u"Meshes from all PointClouds"
+            self.menu_item_5=u"Meshes from all Point Clouds"
             self.menu_item_6=u"Meshes from all Components"
             self.menu_item_7=u"Delete each 2nd frame from chunk"
+            self.menu_item_8=u"Add dates to all chunks"
             self.about_msg=("This plugin built for Metasahpe 2.1.3 and pySide 2 by\n"+
                             "Karnaushenko Alexander Dmitrievich (scadl) at November 2024\n"+
                             "scad.luncher@gmail.com");
@@ -95,4 +99,6 @@ class MyPSX_Localizer:
             self.compProcUseNet="Use network processing"
             self.compProcQaulItem=["Ultra high","High","Medium","Low","Lowest"]
             self.compMarksOk="Keys succesfully added to all compnent names"
+            self.delEachSecondOk = "Each 2nd photo in chunk deleted\nRemain {itA} from {itB} photos"
+            self.addDatesOk = "Added dates, to the names of {procDt} chunks "
 

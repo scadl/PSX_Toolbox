@@ -5,7 +5,7 @@
     <ProjectGuid>b933d964-85e9-4b23-8845-3f1990125fb7</ProjectGuid>
     <ProjectHome>
     </ProjectHome>
-    <StartupFile>myPSX_VideoImport.py</StartupFile>
+    <StartupFile>myPSX_Loader.py</StartupFile>
     <SearchPath>
     </SearchPath>
     <WorkingDirectory>.</WorkingDirectory>
